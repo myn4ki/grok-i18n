@@ -1,0 +1,38 @@
+{
+  "name": "grok-i18n",
+  "version": "1.0.0",
+  "description": "Translate JSON locale files with Grok (xAI), with incremental updates and placeholder safety.",
+  "type": "module",
+  "bin": {
+    "grok-i18n": "bin/grok-i18n.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "grok",
+    "xai",
+    "i18n",
+    "l10n",
+    "translation",
+    "localization",
+    "json",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/myn4ki/grok-i18n.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "homepage": "https://github.com/myn4ki/grok-i18n#readme",
+  "bugs": {
+    "url": "https://github.com/myn4ki/grok-i18n/issues"
+  }
+}
